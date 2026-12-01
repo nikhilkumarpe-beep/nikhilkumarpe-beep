@@ -1,52 +1,6 @@
-# Hi, I'm Nikhil Kumar PE
+# Nikhil Kumar PE
 
-### Aspiring Python Developer | CSE Student | Backend & AI/ML Enthusiast
-
-I'm a Computer Science Engineering student focused on building practical software, strengthening my problem-solving skills, and learning how real-world applications are designed and developed.
-
-Currently, I'm working with **Python, Data Structures & Algorithms, backend development, databases, web development, and AI/ML**. I learn best by building projects and turning concepts into working applications.
-
-## About Me
-
-- Computer Science Engineering student
-- Focused on Python development and problem solving
-- Learning Data Structures & Algorithms and practicing LeetCode
-- Interested in backend development, databases, and web applications
-- Exploring Machine Learning and Computer Vision
-- Building projects to gain hands-on software development experience
-- Open to internship opportunities and real-world software development experience
-
-## Tech Stack
-
-**Languages**
-
-`Python` `Java` `JavaScript`
-
-**Web & Backend**
-
-`Flask` `HTML` `CSS` `JavaScript` `REST APIs`
-
-**Database**
-
-`MySQL` `SQLAlchemy`
-
-**Core Computer Science**
-
-`Data Structures & Algorithms` `OOP` `DBMS`
-
-**AI / ML**
-
-`Machine Learning` `Computer Vision`
-
-**Tools**
-
-`Git` `GitHub` `VS Code`
-
-## GitHub Activity
-
-My GitHub profile contains my public projects, code, and ongoing development work.
-
-[View my GitHub profile](https://github.com/nikhilkumarpe-beep)
+I'm a final-year Computer Science and Engineering student at K S Institute of Technology, Bengaluru. I build Python applications and am open to software development internships, with a focus on backend development.
 
 ## Featured Projects
 
@@ -65,30 +19,12 @@ A browser-based warehouse route visualization tool that uses **Breadth-First Sea
 
 [View PickPlot](https://github.com/nikhilkumarpe-beep/pickplot-order-picker)
 
-## Currently Learning
+## Technical Skills
 
-- Python fundamentals and advanced concepts
-- Data Structures & Algorithms
-- Problem solving and LeetCode
-- Backend development with Flask
-- SQL and database design
-- Machine Learning and Computer Vision
-- Software engineering best practices
+- **Languages** · Python, Java, JavaScript
+- **Backend and databases** · Flask, REST APIs, MySQL, SQLAlchemy
+- **Web and tools** · HTML, CSS, Git, GitHub
 
-## Career Goal
-
-To become a strong software developer by consistently **building, learning, solving problems, and improving through practical experience**.
-
-## Let's Connect
-
-If you're interested in collaborating on projects, discussing technology, or sharing learning resources, feel free to connect with me.
-
-Bengaluru, India
+## Contact
 
 [nikhilkumarpe@gmail.com](mailto:nikhilkumarpe@gmail.com)
-
-[GitHub](https://github.com/nikhilkumarpe-beep)
-
----
-
-**Build. Learn. Improve. Repeat.**
