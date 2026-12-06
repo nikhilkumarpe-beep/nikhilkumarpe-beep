@@ -38,7 +38,7 @@ Uses breadth-first search to find shortest paths through configurable warehouse 
 
 **Logistics planning prototype** · Python, FastAPI, SQLite
 
-Compares road, rail, air, and sea shipping options using estimated cost, travel time, and emissions. This fork credits the [upstream team repository](https://github.com/priyadharshiniep05/Tracksy). The [local setup improvements](https://github.com/nikhilkumarpe-beep/Tracksy/pull/1) are in review.
+Compares freight cost, transit time, and emissions. The Freight Decision Lab models urgent cargo splits across air and rail and shows how delays change the recommended plan. The local app supports shipment booking, role-based dashboards, and tracking. The [setup and verification guide](https://github.com/nikhilkumarpe-beep/Tracksy#verify-a-local-setup) covers running the app and checking it with six regression tests. Tracksy is a team project. See the [upstream repository](https://github.com/priyadharshiniep05/Tracksy).
 
 ## Technical Toolkit
 
