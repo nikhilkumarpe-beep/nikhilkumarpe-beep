@@ -4,19 +4,21 @@ Final-year computer science and engineering student at K S Institute of Technolo
 
 [Portfolio](https://nikhilkumarpe.vercel.app/) · [Résumé (PDF)](https://github.com/nikhilkumarpe-beep/nikhilkumarpe-beep/raw/main/Nikhil-Kumar-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nikhilkumarpe2604/) · [Email](mailto:nikhilkumarpe@gmail.com)
 
-## Selected projects
+## Featured projects
 
 ### [PickPlot](https://github.com/nikhilkumarpe-beep/pickplot-order-picker) · Warehouse picking
 
-What happens when a picker loses Wi-Fi mid-order? PickPlot keeps barcode scans in IndexedDB until the device reconnects. Supervisors can configure warehouse layouts, release tasks and follow order progress.
+What happens when a picker loses Wi-Fi mid-order? PickPlot keeps barcode scans in IndexedDB until the device reconnects. The [interactive route lab](https://nikhilkumarpe.vercel.app/route-lab.html) finds a shortest walk through up to eight stops, even when aisles close. Its tests compare distances across 128 layouts.
 
 **Python · FastAPI · PostgreSQL · Redis** | [Architecture and workflows](https://github.com/nikhilkumarpe-beep/pickplot-order-picker/blob/main/PROJECT.md)
 
 ### [NammaPulse](https://github.com/nikhilkumarpe-beep/BloodBridge) · Blood donation demo
 
-A Bengaluru-based simulation with fictional centres. Staff can schedule camps, limit hourly bookings and check visitors in with one-use tickets. Volunteers can browse requests without exposing contact details.
+A Bengaluru-based simulation with fictional centres. Staff can schedule camps, limit hourly bookings and check visitors in with one-use tickets. Moving a visit preserves the original reservation if the new slot fills first. Concurrent booking tests exercise this case.
 
 **Python · Flask · SQLite · JavaScript** | [Try the camp workflow](https://github.com/nikhilkumarpe-beep/BloodBridge#run-a-donation-camp)
+
+## Other team projects
 
 ### [Tracksy](https://github.com/nikhilkumarpe-beep/Tracksy) · Freight planning
 
