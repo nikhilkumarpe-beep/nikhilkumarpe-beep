@@ -1,51 +1,31 @@
-<h1 align="center">Nikhil Kumar P E</h1>
+# Nikhil Kumar P E
 
-<p align="center">
-  <strong>Final-year Computer Science &amp; Engineering student · Python and backend development</strong><br>
-  K. S. Institute of Technology, Bengaluru
-</p>
+Final-year computer science and engineering student at K S Institute of Technology, Bengaluru. I build Python backends and am looking for an internship or an entry-level software role.
 
-<p align="center">
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#technical-toolkit">Technical toolkit</a> ·
-  <a href="https://www.linkedin.com/in/nikhilkumarpe2604/">LinkedIn</a> ·
-  <a href="mailto:nikhilkumarpe@gmail.com">Email</a>
-</p>
+[Portfolio](https://nikhilkumarpe.vercel.app/) · [Résumé (PDF)](https://github.com/nikhilkumarpe-beep/nikhilkumarpe-beep/raw/main/Nikhil-Kumar-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nikhilkumarpe2604/) · [Email](mailto:nikhilkumarpe@gmail.com)
 
-I build Python applications that connect APIs, databases, and user interfaces. I’m seeking software development internships and entry-level backend roles.
+## Selected projects
 
-## Featured Projects
+### [PickPlot](https://github.com/nikhilkumarpe-beep/pickplot-order-picker) · Warehouse picking
 
-### [BloodBridge](https://github.com/nikhilkumarpe-beep/BloodBridge)
+What happens when a picker loses Wi-Fi mid-order? PickPlot keeps barcode scans in IndexedDB until the device reconnects. Supervisors can configure warehouse layouts, release tasks and follow order progress.
 
-**Donation management web application** · Python, Flask, SQLAlchemy, MySQL
+**Python · FastAPI · PostgreSQL · Redis** | [Architecture and workflows](https://github.com/nikhilkumarpe-beep/pickplot-order-picker/blob/main/PROJECT.md)
 
-Supports donor registration, blood requests, and inventory workflows. The backend uses an application factory, relational models, and environment-based configuration.
+### [NammaPulse](https://github.com/nikhilkumarpe-beep/BloodBridge) · Blood donation demo
 
-### [NoNap](https://github.com/nikhilkumarpe-beep/NoNap)
+A Bengaluru-based simulation with fictional centres. Staff can schedule camps, limit hourly bookings and check visitors in with one-use tickets. Volunteers can browse requests without exposing contact details.
 
-**Driver drowsiness detection prototype** · Python, FastAPI, OpenCV, Expo
+**Python · Flask · SQLite · JavaScript** | [Try the camp workflow](https://github.com/nikhilkumarpe-beep/BloodBridge#run-a-donation-camp)
 
-Processes camera frames over WebSocket and uses facial landmarks and eye and mouth aspect ratios to drive alerts. The working fork documents model requirements and attributes the [original team repository](https://github.com/priyadharshiniep05/NoNap).
+### [Tracksy](https://github.com/nikhilkumarpe-beep/Tracksy) · Freight planning
 
-### [PickPlot Order Picker](https://github.com/nikhilkumarpe-beep/pickplot-order-picker)
+Compare estimated cost, time and emissions before booking a shipment. Changing the shipment clears stale quotes so the booking reflects the latest inputs.
 
-**Warehouse route visualizer** · JavaScript, HTML, CSS
+**Python · FastAPI · SQLite** | [Team project](https://github.com/priyadharshiniep05/Tracksy)
 
-Uses breadth-first search to find shortest paths through configurable warehouse grids. The repository includes automated routing tests and a Chromium smoke test. Open `index.html` to try the visualizer locally.
+### [NoNap](https://github.com/nikhilkumarpe-beep/NoNap) · Driver fatigue prototype
 
-### [Tracksy](https://github.com/nikhilkumarpe-beep/Tracksy)
+Camera frames stream over WebSockets to a computer vision backend. Eye and mouth measurements drive an alert with separate thresholds for entering and clearing the warning state.
 
-**Logistics planning prototype** · Python, FastAPI, SQLite
-
-Compares freight cost, transit time, and emissions. The Freight Decision Lab models urgent cargo splits across air and rail and shows how delays change the recommended plan. The local app supports shipment booking, role-based dashboards, and tracking. The [setup and verification guide](https://github.com/nikhilkumarpe-beep/Tracksy#verify-a-local-setup) covers running the app and checking it with six regression tests. Tracksy is a team project. See the [upstream repository](https://github.com/priyadharshiniep05/Tracksy).
-
-## Technical Toolkit
-
-| Area | Tools used in my projects |
-| --- | --- |
-| Backend | Python, Flask, FastAPI, REST APIs, WebSockets |
-| Data | SQLAlchemy, MySQL, SQLite |
-| Web and mobile | JavaScript, HTML, CSS, React Native, Expo |
-| Computer vision | OpenCV, dlib, facial landmarks |
-| Version control and testing | Git, GitHub Actions, Node.js test runner, Playwright |
+**Python · OpenCV · YOLO · dlib · Expo** | [Team project](https://github.com/priyadharshiniep05/NoNap)
